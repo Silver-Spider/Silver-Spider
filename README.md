@@ -119,13 +119,13 @@ A digital VLSI portfolio with Verilog designs, Vivado testbenches, simulation wa
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pcharan01/"><img src="https://img.shields.io/badge/LinkedIn-Connect-203A30?style=for-the-badge&amp;labelColor=79502E" alt="Connect on LinkedIn"></a>
-  <a href="https://charan-hardware-portfolio.tautcliff512.chatgpt.site/"><img src="https://img.shields.io/badge/Portfolio-Visit-203A30?style=for-the-badge&amp;labelColor=79502E" alt="Visit my hardware and VLSI portfolio"></a>
+  <a href="https://charanworks1.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-203A30?style=for-the-badge&amp;labelColor=79502E" alt="Visit my hardware and VLSI portfolio"></a>
   <a href="mailto:charanat2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-203A30?style=for-the-badge&amp;labelColor=79502E&amp;logo=gmail&amp;logoColor=white" alt="Email me on Gmail"></a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pcharan01/">pcharan01</a> ·
-  <a href="https://charan-hardware-portfolio.tautcliff512.chatgpt.site/">Hardware &amp; VLSI Portfolio</a> ·
+  <a href="https://charanworks1.netlify.app/">Hardware &amp; VLSI Portfolio</a> ·
   <a href="mailto:charanat2006@gmail.com">charanat2006@gmail.com</a>
 </p>
 
