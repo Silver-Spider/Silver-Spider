@@ -10,7 +10,8 @@
   <a href="#tech-stack">Tech Stack</a> ·
   <a href="#featured-projects">Projects</a> ·
   <a href="#github-stats">GitHub Stats</a> ·
-  <a href="#currently">Currently</a>
+  <a href="#currently">Currently</a> ·
+  <a href="#connect">Connect</a>
 </p>
 
 <table>
@@ -110,7 +111,23 @@ A digital VLSI portfolio with Verilog designs, Vivado testbenches, simulation wa
 
 - Exploring cache coherence, RTL verification, and the RTL-to-GDSII flow.
 - Building with ESP32, sensor interfaces, and motor control.
-- Happy to talk about Verilog, FPGA design, and autonomous robotics. [Find me on LinkedIn.](https://www.linkedin.com/in/pcharan01/)
+- Happy to talk about Verilog, FPGA design, and autonomous robotics.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/trace-divider.png"><img src="assets/trace-divider.gif" width="900" alt=""></picture>
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pcharan01/"><img src="https://img.shields.io/badge/LinkedIn-Connect-203A30?style=for-the-badge&amp;labelColor=79502E" alt="Connect on LinkedIn"></a>
+  <a href="https://charan-hardware-portfolio.tautcliff512.chatgpt.site/"><img src="https://img.shields.io/badge/Portfolio-Visit-203A30?style=for-the-badge&amp;labelColor=79502E" alt="Visit my hardware and VLSI portfolio"></a>
+  <a href="mailto:charanat2006@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-203A30?style=for-the-badge&amp;labelColor=79502E&amp;logo=gmail&amp;logoColor=white" alt="Email me on Gmail"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pcharan01/">pcharan01</a> ·
+  <a href="https://charan-hardware-portfolio.tautcliff512.chatgpt.site/">Hardware &amp; VLSI Portfolio</a> ·
+  <a href="mailto:charanat2006@gmail.com">charanat2006@gmail.com</a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Silver-Spider">
