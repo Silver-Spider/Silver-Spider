@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/chip-banner.png">
-    <img src="assets/chip-banner.gif" width="900" alt="P. Charan • Digital VLSI and embedded systems • A moving isometric chip with copper signals around the board">
+    <img src="assets/chip-banner.gif" width="900" alt="P. Charan • Digital VLSI and embedded systems • A square chip floats above the board as copper signals travel around its border">
   </picture>
 </p>
 
